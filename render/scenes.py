@@ -720,7 +720,7 @@ def climate_record(w, h, k='climate'):
     for i, (lbl, v, col, txt) in enumerate(bars):
         x = w * .58 + i * w * .22
         out.append(f'<rect x="{x:.1f}" y="{base - v * scale:.1f}" width="{bw:.1f}" height="{v * scale:.1f}" fill="{col}"/>'
-                   f'<text x="{x + bw / 2:.1f}" y="{base - v * scale - 4:.1f}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="{h * .06:.1f}" fill="#fff">{txt}</text>'
+                   f'<text x="{x + bw / 2:.1f}" y="{(base - v * scale - 4) if v >= 2 else (base - v * scale + h * .075):.1f}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="{h * .06:.1f}" fill="{"#fff" if v >= 2 else "#3a1606"}">{txt}</text>'
                    f'<text x="{x + bw / 2:.1f}" y="{base + h * .07:.1f}" text-anchor="middle" font-family="Inter" font-weight="700" font-size="{h * .045:.1f}" fill="#ffd9b8">{lbl}</text>')
     ly = base - 2.0 * scale
     out.append(f'<line x1="{w * .55:.1f}" x2="{w * .98:.1f}" y1="{ly:.1f}" y2="{ly:.1f}" stroke="#fff" stroke-width="1.4" stroke-dasharray="4 3"/>'

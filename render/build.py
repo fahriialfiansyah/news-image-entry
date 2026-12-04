@@ -125,6 +125,9 @@ body{font-family:Inter;color:var(--ink);-webkit-font-smoothing:antialiased;text-
 .itag{color:#fff;font:800 7.6px/1 Inter;padding:2.5px 4px;letter-spacing:.05em;border-radius:2px;flex:none}
 .cap{position:absolute;left:0;right:0;bottom:0;height:11px;background:#232a36;color:#e9e6de;font:600 8.2px/1 Inter;padding:2px 6px;white-space:nowrap;overflow:hidden}
 .lower{display:flex;gap:8px;margin:7px 12px 0}
+.hero .card.big{width:var(--map-w,330px);height:var(--hero-h);flex:none}
+.card.big h2{font-size:19px;line-height:1.1}
+.card.big .d{font-size:12px}
 .also{flex:1}
 .also .hd{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);padding-top:2px;
  font:800 10.5px Inter;letter-spacing:.05em}
@@ -163,9 +166,9 @@ window.addEventListener('load', () => {
 """
 
 
-def card_html(s, n, w, pic_h):
+def card_html(s, n, w, pic_h, cls='card'):
     fact = f'<div class="fact">{E(s["fact"])}</div>' if s.get('fact') else ''
-    return (f'<div class="card"><div class="pic">{scene_svg(s, w, pic_h - 11, f"c{n}")}'
+    return (f'<div class="{cls}"><div class="pic" style="height:{pic_h}px">{scene_svg(s, w, pic_h - 11, f"c{n}")}'
             f'<div class="num">{n}</div>{fact}<div class="cap" data-fit="cap{n}">{E(s["sources"])}</div></div>'
             f'<div class="body" data-fit="card{n}"><div class="krow"><div class="kick">{E(s["kicker"])}</div>{inline_tag(s["status"])}</div>'
             f'<h2>{E(s["headline"])}</h2>'
@@ -193,8 +196,8 @@ def page(data, opts):
     top = (f'<div class="top block"><span>{E(data["kicker_left"])}</span>'
            f'<span class="r">{n_total} STORIES · {regions} REGIONS · EVERY ONE FROM THURSDAY 3 DEC 2026 · TIMES UTC</span></div>')
     mast = f'<div class="mast block"><div class="date">{E(data["date_line"])}</div><div class="deck">{E(data["deck"])}</div></div>'
-    tl = '<div class="tl block" data-fit="timeline"><div class="lbl">THURSDAY IN UTC</div>' + ''.join(
-        f'<div class="ev"><b>{E(t)}</b>{E(x)}</div>' for t, x in data['timeline']) + '</div>'
+    tl = ('<div class="tl block" data-fit="timeline"><div class="lbl">THURSDAY IN UTC</div>' + ''.join(
+        f'<div class="ev"><b>{E(t)}</b>{E(x)}</div>' for t, x in data['timeline']) + '</div>') if data.get('timeline') else ''
     figs = ''.join(f'<div class="fig"><div class="v">{E(v)}</div><div class="w">{w}</div></div>' for v, w in lead['figures'])
     lead_fact = f'<div class="fact">{E(lead["fact"])}</div>' if lead.get('fact') else ''
     lead_html = (f'<div class="lead" data-fit="lead"><div class="pic">{scene_svg(lead, lead_pic_w, hero_h - 2, "lead")}'
@@ -208,19 +211,28 @@ def page(data, opts):
                   for i, s in enumerate(located, 1))
     mapbox = (f'<div class="mapbox" data-fit="map"><div class="hd">WHERE IT HAPPENED<span>pins = story numbers</span></div>'
               f'{map_svg(data, map_w - 14, map_h, pins)}<div class="mapkey">{key}</div></div>')
-    hero = f'<div class="hero block">{lead_html}{mapbox}</div>'
-    grid = '<div class="grid block">' + ''.join(card_html(c, i + 2, card_w, pic_h) for i, c in enumerate(cards)) + '</div>'
+    # map_low: the hero pairs the lead with story 2 as a large card, and the map sits beside the briefs below.
+    map_low = bool(int(o.get('map_low', 0)))
+    if map_low:
+        big = card_html(cards[0], 2, map_w, int(o.get('big_pic_h', 120)), cls='card big')
+        hero = f'<div class="hero block">{lead_html}{big}</div>'
+        grid = '<div class="grid block">' + ''.join(card_html(c, i + 3, card_w, pic_h) for i, c in enumerate(cards[1:])) + '</div>'
+    else:
+        hero = f'<div class="hero block">{lead_html}{mapbox}</div>'
+        grid = '<div class="grid block">' + ''.join(card_html(c, i + 2, card_w, pic_h) for i, c in enumerate(cards)) + '</div>'
     first_brief = 2 + len(cards)
     items = []
     for i, b in enumerate(briefs):
         claim = '<span class="ct">CLAIM</span>' if b.get('status') == 'CLAIM' else ''
         items.append(f'<div class="it" data-fit="brief{first_brief + i}"><span class="n">{first_brief + i}</span><span class="p">{E(b["place"])}:</span>'
                      f'<span class="t" data-fit="brief{first_brief + i}-text">{E(b["text"])}</span>{claim}<span class="s">{E(b["source"])}</span></div>')
-    per_col = -(-len(items) // 3)
-    cols = ''.join('<div>' + ''.join(items[c * per_col:(c + 1) * per_col]) + '</div>' for c in range(3))
-    also = (f'<div class="lower block"><div class="also"><div class="hd">ALSO ON THURSDAY 3 DECEMBER'
+    n_cols = int(o.get('brief_cols', 3))
+    per_col = -(-len(items) // n_cols)
+    cols = ''.join('<div>' + ''.join(items[c * per_col:(c + 1) * per_col]) + '</div>' for c in range(n_cols))
+    low_map = mapbox if map_low else ''
+    also = (f'<div class="lower block">{low_map}<div class="also"><div class="hd">ALSO ON THURSDAY 3 DECEMBER'
             f'<span>{E(data.get("also_note", f"{len(briefs)} more dated stories, each with its outlet"))}</span></div>'
-            f'<div class="cols">{cols}</div></div></div>')
+            f'<div class="cols" style="grid-template-columns:repeat({n_cols},minmax(0,1fr))">{cols}</div></div></div>')
     dc = (f'<div class="dc block" data-fit="datecheck"><b class="l">DATE CHECK</b><div>{data["date_check_html"]}</div></div>')
     legend = ''.join(f'<span><i style="background:{STATUS_COLORS[s]}">{s}</i>{E(t)}</span>' for s, t in (
         ('OFFICIAL', "an authority's own word or data"), ('CONFIRMED', 'two or more outlets'),

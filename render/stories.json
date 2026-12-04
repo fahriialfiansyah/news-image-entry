@@ -2,28 +2,7 @@
  "kicker_left": "THE WORLD ON ONE PAGE",
  "date_line": "Thursday 3 December 2026",
  "deck": "November breaks 2°C for the first time, a Russian strike hits a Kyiv mall, Kim ends his China state visit",
- "timeline": [
-  [
-   "01:15",
-   "Seoul upholds Kim Keon Hee term"
-  ],
-  [
-   "02:21",
-   "M5.3 quake off Mackay"
-  ],
-  [
-   "13:30",
-   "US jobless claims 181,000"
-  ],
-  [
-   "19:30",
-   "Brent settles $92.94"
-  ],
-  [
-   "20:14",
-   "Europa Clipper flyby"
-  ]
- ],
+ "timeline": [],
  "lead": {
   "scene": "climate_record",
   "kicker": "GLOBAL · CLIMATE · COPERNICUS DATA",
@@ -43,7 +22,7 @@
     "hottest day,<br>28 November"
    ]
   ],
-  "why": "Paris is judged over decades, but no month had passed 2°C before.",
+  "why": "No single month had passed 2°C before.",
   "when": "Reported Thu 3 Dec",
   "sources": "Copernicus ERA5 · Guardian · AP · Scientific American",
   "status": "CONFIRMED",
@@ -163,6 +142,21 @@
    "map_label": "Gaza",
    "region": "Middle East",
    "field": "humanitarian"
+  },
+  {
+   "scene": "tower_debris",
+   "kicker": "SAUDI ARABIA · YEMEN · WAR",
+   "headline": "Houthi missile debris hits a Riyadh office tower",
+   "detail_html": "Debris from an intercepted cruise missile; <em>4 hurt</em> in the Olaya district.",
+   "fact": "4 HURT",
+   "status": "CONFIRMED",
+   "when": "Thu 3 Dec",
+   "sources": "Al Jazeera · AFP · Arab News",
+   "lon": 46.68,
+   "lat": 24.69,
+   "map_label": "Riyadh",
+   "region": "Middle East",
+   "field": "war"
   },
   {
    "scene": "assembly_vote",
@@ -322,14 +316,6 @@
    "status": "CONFIRMED"
   },
   {
-   "place": "Riyadh",
-   "text": "Houthi missile debris hits tower, 4 hurt",
-   "source": "AFP",
-   "region": "Middle East",
-   "field": "war",
-   "status": "CONFIRMED"
-  },
-  {
    "place": "Saudi base",
    "text": "Syria’s navy chief, 3 officers die in drill",
    "source": "Al Jazeera",
@@ -391,14 +377,18 @@
  "regions": 12,
  "fields": 18,
  "opts": {
-  "card_h": 167.0,
-  "pic_h": 82.0,
-  "hero_h": 193.0,
+  "card_h": 162.0,
+  "pic_h": 77.0,
+  "hero_h": 186.0,
   "map_h": 150.0,
-  "also_lh": 19.0,
-  "date_size": 44.0,
-  "lead_pic_w": 262.0
+  "also_lh": 17.2,
+  "date_size": 42.0,
+  "lead_pic_w": 262.0,
+  "map_low": 1.0,
+  "big_pic_h": 90.0,
+  "brief_cols": 2.0,
+  "map_w": 330.0
  },
- "also_note": "18 more stories from the same day",
+ "also_note": "17 more stories from the same day",
  "extra_css": ".it{font-size:13px}.it .t,.it .p{font-size:13.6px}.it .n{font-size:11px;width:17px}.it .s{display:none}.card h2{font-size:15px;line-height:1.1}.mapkey{display:none}.dc{font-size:11px}.dc b.l{font-size:10px}.card h2{font-size:15.6px}.card .d{font-size:11.2px}"
 }
