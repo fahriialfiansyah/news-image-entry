@@ -1,0 +1,522 @@
+{
+ "kicker_left": "THE WORLD ON ONE PAGE",
+ "date_line": "Thursday 3 December 2026",
+ "deck": "November breaks 2°C for the first time, a Russian strike hits a Kyiv mall, Kim ends his China state visit",
+ "timeline": [
+  [
+   "01:15",
+   "Seoul upholds Kim Keon Hee term"
+  ],
+  [
+   "02:21",
+   "M5.3 quake off Mackay"
+  ],
+  [
+   "13:30",
+   "US jobless claims 181,000"
+  ],
+  [
+   "19:30",
+   "Brent settles $92.94"
+  ],
+  [
+   "20:14",
+   "Europa Clipper flyby"
+  ]
+ ],
+ "lead": {
+  "scene": "climate_record",
+  "kicker": "GLOBAL · CLIMATE · COPERNICUS DATA",
+  "headline": "November is the first month on record above 2°C of warming",
+  "detail_html": "Preliminary Copernicus ERA5 data: November 2026 was <em>2.05°C</em> above the 1850–1900 average, past the old monthly record of about 1.78°C.",
+  "figures": [
+   [
+    "2.05°C",
+    "November above<br>pre-industrial"
+   ],
+   [
+    "+0.27°C",
+    "beyond the old<br>monthly record"
+   ],
+   [
+    "2.30°C",
+    "hottest day,<br>28 November"
+   ]
+  ],
+  "why": "Paris is judged over decades, but no month had passed 2°C before.",
+  "when": "Reported Thu 3 Dec",
+  "sources": "Copernicus ERA5 · Guardian · AP · Scientific American",
+  "status": "CONFIRMED",
+  "fact": "FIRST MONTH ABOVE 2°C",
+  "lon": null,
+  "lat": null,
+  "map_label": "World",
+  "region": "Global",
+  "field": "climate"
+ },
+ "cards": [
+  {
+   "scene": "kyiv_strike",
+   "kicker": "UKRAINE · KYIV · WAR",
+   "headline": "Russian strike hits a Kyiv shopping mall, killing 4",
+   "detail_html": "Daytime hit on an Obolon mall: <em>4 dead, 12 hurt</em>; third day of raids.",
+   "fact": "4 KILLED",
+   "status": "CONFIRMED",
+   "when": "Thu 3 Dec",
+   "sources": "Kyiv city admin · AP · Al Jazeera",
+   "lon": 30.5,
+   "lat": 50.5,
+   "map_label": "Kyiv",
+   "region": "Eastern Europe",
+   "field": "war"
+  },
+  {
+   "scene": "kim_train",
+   "kicker": "CHINA · NORTH KOREA",
+   "headline": "Kim ends N. Korea’s first state visit to China since 1982",
+   "detail_html": "Beijing says it is over, after Xi talks; the first in <em>44 years</em>.",
+   "fact": "VISIT ENDS",
+   "status": "CONFIRMED",
+   "when": "Thu 3 Dec",
+   "sources": "Reuters · Yonhap · KCNA",
+   "lon": 117.2,
+   "lat": 39.1,
+   "map_label": "Tianjin",
+   "region": "East Asia",
+   "field": "diplomacy"
+  },
+  {
+   "scene": "parliament_seats",
+   "kicker": "INDIA · PARLIAMENT",
+   "headline": "India’s upper house votes to enlarge Lok Sabha to 850",
+   "detail_html": "Rajya Sabha passes it <em>177–65</em>; a third of seats for women.",
+   "fact": "177–65",
+   "status": "CONFIRMED",
+   "when": "Thu 3 Dec",
+   "sources": "ThePrint · Outlook · Hans India",
+   "lon": 77.2,
+   "lat": 28.6,
+   "map_label": "New Delhi",
+   "region": "South Asia",
+   "field": "politics",
+   "scene_args": {
+    "before": 543,
+    "after": 850
+   }
+  },
+  {
+   "scene": "mountains_flood",
+   "kicker": "NEPAL · DISASTER",
+   "headline": "Nepal declares 3,915 missing from August flood dead",
+   "detail_html": "<em>623 were foreigners</em>; the flood’s official toll is now 5,366.",
+   "fact": "3,915 DEAD",
+   "status": "OFFICIAL",
+   "when": "Thu 3 Dec",
+   "sources": "Nepal NDRRMA · AFP · Reuters",
+   "lon": 85.3,
+   "lat": 27.7,
+   "map_label": "Nepal",
+   "region": "South Asia",
+   "field": "disaster"
+  },
+  {
+   "scene": "elnino_globe",
+   "kicker": "PACIFIC · CLIMATE · WMO",
+   "headline": "WMO: El Niño is the strongest since records began in 1950",
+   "detail_html": "Pacific forecast a record <em>3.6°C above normal</em> for Dec–Feb.",
+   "fact": "SINCE 1950",
+   "status": "OFFICIAL",
+   "when": "Thu 3 Dec",
+   "sources": "WMO · AFP",
+   "lon": -140,
+   "lat": 0,
+   "map_label": "Pacific",
+   "region": "Global",
+   "field": "climate"
+  },
+  {
+   "scene": "tanker_mine",
+   "kicker": "IRAN · STRAIT OF HORMUZ",
+   "headline": "Iran says two more tankers hit mines in Hormuz",
+   "detail_html": "No ship named. Oil still falls: <em>Brent $92.94, −2.5%</em>.",
+   "fact": "BRENT −2.5%",
+   "status": "CLAIM",
+   "when": "Thu 3 Dec",
+   "sources": "Iranian state media · CBS · Bloomberg",
+   "lon": 56.3,
+   "lat": 26.6,
+   "map_label": "Hormuz",
+   "region": "Middle East",
+   "field": "energy"
+  },
+  {
+   "scene": "tents_flood",
+   "kicker": "GAZA · HUMANITARIAN",
+   "headline": "Storm floods 20,000+ Gaza tents; a boy, 5, drowns",
+   "detail_html": "<em>67 camps</em> swamped; 4,902 families hit, Gaza officials say.",
+   "fact": "20,000+ TENTS",
+   "status": "CONFIRMED",
+   "when": "Thu 3 Dec",
+   "sources": "Gaza media office · Al Jazeera · Anadolu",
+   "lon": 34.3,
+   "lat": 31.3,
+   "map_label": "Gaza",
+   "region": "Middle East",
+   "field": "humanitarian"
+  },
+  {
+   "scene": "assembly_vote",
+   "kicker": "ETHIOPIA · POLITICS",
+   "headline": "Ethiopia’s parliament votes in an executive presidency",
+   "detail_html": "The PM becomes <em>President</em>: 6-year terms, two at most.",
+   "fact": "6-YEAR TERMS",
+   "status": "CONFIRMED",
+   "when": "Thu 3 Dec",
+   "sources": "AP · Africanews · KT Press",
+   "lon": 38.7,
+   "lat": 9.0,
+   "map_label": "Addis Ababa",
+   "region": "East Africa",
+   "field": "politics"
+  },
+  {
+   "scene": "hearing_chip",
+   "kicker": "UNITED STATES · TECH",
+   "headline": "Nvidia’s Huang tells Senate its chips reached China",
+   "detail_html": "Admits chips were diverted; denies Nvidia was to blame.",
+   "fact": "SENATE HEARING",
+   "status": "CONFIRMED",
+   "when": "Thu 3 Dec",
+   "sources": "CNBC · NPR · PBS",
+   "lon": -77.0,
+   "lat": 38.9,
+   "map_label": "Washington",
+   "region": "North America",
+   "field": "tech"
+  },
+  {
+   "scene": "exile_return",
+   "kicker": "VENEZUELA · POLITICS",
+   "headline": "Edmundo González returns to Venezuela from exile",
+   "detail_html": "Seen by many as 2024’s winner; <em>Machado greets him</em>.",
+   "fact": "HOME AFTER 2 YEARS",
+   "status": "CONFIRMED",
+   "when": "Thu 3 Dec",
+   "sources": "AP · Al Jazeera · Bloomberg",
+   "lon": -67.0,
+   "lat": 10.6,
+   "map_label": "Caracas",
+   "region": "South America",
+   "field": "politics"
+  },
+  {
+   "scene": "bitcoin_drop",
+   "kicker": "MARKETS · CRYPTO",
+   "headline": "Bitcoin sinks below $51,000, a two-year low",
+   "detail_html": "Lowest since <em>August 2024</em>, amid warnings AI threatens encryption.",
+   "fact": "2-YEAR LOW",
+   "status": "CONFIRMED",
+   "when": "Thu 3 Dec",
+   "sources": "Fortune · Yahoo Finance · TheStreet",
+   "lon": null,
+   "lat": null,
+   "map_label": "Markets",
+   "region": "Global",
+   "field": "markets"
+  },
+  {
+   "scene": "spacecraft_flyby",
+   "kicker": "SPACE · NASA",
+   "headline": "Europa Clipper swings past Earth on its way to Jupiter",
+   "detail_html": "Closest approach <em>20:14 UTC, 3,228 km</em>; Jupiter in 2030.",
+   "fact": "20:14 UTC",
+   "status": "OFFICIAL",
+   "when": "Thu 3 Dec",
+   "sources": "NASA · Sky & Telescope",
+   "lon": -25.0,
+   "lat": 10.0,
+   "map_label": "Atlantic (approx.)",
+   "region": "Space",
+   "field": "space"
+  }
+ ],
+ "briefs": [
+  {
+   "place": "Brussels",
+   "text": "EU agrees steps to curb Russian tourist visas",
+   "source": "Euronews",
+   "region": "Western Europe",
+   "field": "diplomacy",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Moscow",
+   "text": "summons UK, French envoys over ‘fake’ call",
+   "source": "France 24",
+   "region": "Eastern Europe",
+   "field": "diplomacy",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Moscow",
+   "text": "warns of reply if Poland downs its missiles",
+   "source": "AP",
+   "region": "Eastern Europe",
+   "field": "diplomacy",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Berlin",
+   "text": "summons Russian envoy over Kyiv embassy hit",
+   "source": "Euronews",
+   "region": "Western Europe",
+   "field": "diplomacy",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Paris",
+   "text": "Denmark signs French nuclear-deterrence pact",
+   "source": "Bloomberg",
+   "region": "Western Europe",
+   "field": "security",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Brussels",
+   "text": "EU finds Meta broke DSA rules on scam ads",
+   "source": "EU Commission",
+   "region": "Western Europe",
+   "field": "tech",
+   "status": "OFFICIAL"
+  },
+  {
+   "place": "Tatarstan",
+   "text": "Ukraine drones hit Taneco refinery",
+   "source": "Kyiv Independent",
+   "region": "Eastern Europe",
+   "field": "war",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Odesa",
+   "text": "Russia says it hit two cargo ships",
+   "source": "Reuters",
+   "region": "Eastern Europe",
+   "field": "war",
+   "status": "CLAIM"
+  },
+  {
+   "place": "Brussels",
+   "text": "2027 asylum pool gets 10,732 pledges",
+   "source": "Euronews",
+   "region": "Western Europe",
+   "field": "migration",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Vatican",
+   "text": "abuse panel faults church on survivors",
+   "source": "AP",
+   "region": "Western Europe",
+   "field": "religion",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Geneva",
+   "text": "chess Game 8 drawn; Sindarov leads 5–3",
+   "source": "Chess.com",
+   "region": "Western Europe",
+   "field": "sport",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Seoul",
+   "text": "Kim Keon Hee’s 5-year term upheld; 9 in all",
+   "source": "Yonhap",
+   "region": "East Asia",
+   "field": "law",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Seoul",
+   "text": "first Sovereignty Day on martial-law date",
+   "source": "Yonhap",
+   "region": "East Asia",
+   "field": "politics",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Tokyo",
+   "text": "US–Japan emergency FX call as yen slides",
+   "source": "Bloomberg",
+   "region": "East Asia",
+   "field": "economy",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Seoul",
+   "text": "won at 26-month high: 1,321.3 per dollar",
+   "source": "Korea Herald",
+   "region": "East Asia",
+   "field": "markets",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Xiamen",
+   "text": "N. Korea’s taekwondo on UNESCO list",
+   "source": "Yonhap",
+   "region": "East Asia",
+   "field": "culture",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Papua",
+   "text": "unrest toll put at about 40",
+   "source": "Reuters",
+   "region": "Southeast Asia",
+   "field": "conflict",
+   "status": "REPORTED"
+  },
+  {
+   "place": "Kuala Lumpur",
+   "text": "ex-PM Muhyiddin cleared of sedition",
+   "source": "Bernama",
+   "region": "Southeast Asia",
+   "field": "law",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Dhaka",
+   "text": "Hasina puts off her 16 Dec return",
+   "source": "The Week",
+   "region": "South Asia",
+   "field": "politics",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Sydney",
+   "text": "ASIO warns of Bondi copycat attack risk",
+   "source": "ABC",
+   "region": "Oceania",
+   "field": "security",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Mackay",
+   "text": "M5.3 quake off Queensland, no tsunami",
+   "source": "ABC",
+   "region": "Oceania",
+   "field": "disaster",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Jerusalem",
+   "text": "Bennett’s MKs back an Eisenkot coalition",
+   "source": "TOI",
+   "region": "Middle East",
+   "field": "politics",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Riyadh",
+   "text": "Houthi missile debris hits tower, 4 hurt",
+   "source": "AFP",
+   "region": "Middle East",
+   "field": "war",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Saudi Arabia",
+   "text": "Syria’s navy chief among 4 officers killed",
+   "source": "Al Jazeera",
+   "region": "Middle East",
+   "field": "war",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Rafah",
+   "text": "first 500 stabilisation troops due in 60 days",
+   "source": "Reuters",
+   "region": "Middle East",
+   "field": "security",
+   "status": "OFFICIAL"
+  },
+  {
+   "place": "Nyala",
+   "text": "drone hits UN aid guesthouse in Sudan",
+   "source": "AFP",
+   "region": "East Africa",
+   "field": "war",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Banjul",
+   "text": "Gambia campaign ends before marble vote",
+   "source": "AP",
+   "region": "West Africa",
+   "field": "politics",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Washington",
+   "text": "jobless claims 181,000, lowest since 1969",
+   "source": "Labor Dept",
+   "region": "North America",
+   "field": "economy",
+   "status": "OFFICIAL"
+  },
+  {
+   "place": "Washington",
+   "text": "Trump signs energy-permitting law",
+   "source": "CNBC",
+   "region": "North America",
+   "field": "energy",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Carrefour",
+   "text": "Bukele says troops seized gang-held plant",
+   "source": "Reuters",
+   "region": "Caribbean",
+   "field": "security",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Brasília",
+   "text": "public-security amendment enacted",
+   "source": "Agência Brasil",
+   "region": "South America",
+   "field": "law",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "Ottawa",
+   "text": "Carney: Canada will miss 2030 climate goal",
+   "source": "CBC",
+   "region": "North America",
+   "field": "climate",
+   "status": "CONFIRMED"
+  },
+  {
+   "place": "New York",
+   "text": "Dow ends 7-day run; Nasdaq +0.34%",
+   "source": "24/7 Wall St",
+   "region": "North America",
+   "field": "markets",
+   "status": "CONFIRMED"
+  }
+ ],
+ "date_check_html": "Not Thursday news, so left out: Ukraine’s 24-dead toll (2 Dec) · Mauritania boat (c. 28 Nov) · Pentagon “space weapon” report (1 Dec) · Buffett’s death (1 Dec) · UAE quits Sudan Quad (2 Dec)",
+ "footer_right": "times UTC · drawings made in code, not photographs",
+ "regions": 12,
+ "fields": 18,
+ "opts": {
+  "card_h": 148,
+  "pic_h": 68,
+  "hero_h": 208,
+  "map_h": 130,
+  "also_lh": 13.9,
+  "date_size": 46,
+  "lead_pic_w": 262
+ }
+}
