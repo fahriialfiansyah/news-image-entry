@@ -28,7 +28,7 @@
   "scene": "climate_record",
   "kicker": "GLOBAL · CLIMATE · COPERNICUS DATA",
   "headline": "November is the first month on record above 2°C of warming",
-  "detail_html": "Preliminary Copernicus ERA5 data: November 2026 was <em>2.05°C</em> above the 1850–1900 average, past the old monthly record of about 1.78°C.",
+  "detail_html": "Copernicus ERA5 data: <em>2.05°C</em> above the 1850–1900 average; the old monthly record was about 1.78°C.",
   "figures": [
    [
     "2.05°C",
@@ -250,30 +250,6 @@
    "status": "CONFIRMED"
   },
   {
-   "place": "Moscow",
-   "text": "summons UK, French envoys over ‘fake’ call",
-   "source": "France 24",
-   "region": "Eastern Europe",
-   "field": "diplomacy",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Moscow",
-   "text": "warns of reply if Poland downs its missiles",
-   "source": "AP",
-   "region": "Eastern Europe",
-   "field": "diplomacy",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Berlin",
-   "text": "summons Russian envoy over Kyiv embassy hit",
-   "source": "Euronews",
-   "region": "Western Europe",
-   "field": "diplomacy",
-   "status": "CONFIRMED"
-  },
-  {
    "place": "Paris",
    "text": "Denmark signs French nuclear-deterrence pact",
    "source": "Bloomberg",
@@ -290,14 +266,6 @@
    "status": "OFFICIAL"
   },
   {
-   "place": "Tatarstan",
-   "text": "Ukraine drones hit Taneco refinery",
-   "source": "Kyiv Independent",
-   "region": "Eastern Europe",
-   "field": "war",
-   "status": "CONFIRMED"
-  },
-  {
    "place": "Odesa",
    "text": "Russia says it hit two cargo ships",
    "source": "Reuters",
@@ -306,67 +274,11 @@
    "status": "CLAIM"
   },
   {
-   "place": "Brussels",
-   "text": "2027 asylum pool gets 10,732 pledges",
-   "source": "Euronews",
-   "region": "Western Europe",
-   "field": "migration",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Vatican",
-   "text": "abuse panel faults church on survivors",
-   "source": "AP",
-   "region": "Western Europe",
-   "field": "religion",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Geneva",
-   "text": "chess Game 8 drawn; Sindarov leads 5–3",
-   "source": "Chess.com",
-   "region": "Western Europe",
-   "field": "sport",
-   "status": "CONFIRMED"
-  },
-  {
    "place": "Seoul",
    "text": "Kim Keon Hee’s 5-year term upheld; 9 in all",
    "source": "Yonhap",
    "region": "East Asia",
    "field": "law",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Seoul",
-   "text": "first Sovereignty Day on martial-law date",
-   "source": "Yonhap",
-   "region": "East Asia",
-   "field": "politics",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Tokyo",
-   "text": "US–Japan emergency FX call as yen slides",
-   "source": "Bloomberg",
-   "region": "East Asia",
-   "field": "economy",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Seoul",
-   "text": "won at 26-month high: 1,321.3 per dollar",
-   "source": "Korea Herald",
-   "region": "East Asia",
-   "field": "markets",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Xiamen",
-   "text": "N. Korea’s taekwondo on UNESCO list",
-   "source": "Yonhap",
-   "region": "East Asia",
-   "field": "culture",
    "status": "CONFIRMED"
   },
   {
@@ -410,14 +322,6 @@
    "status": "CONFIRMED"
   },
   {
-   "place": "Jerusalem",
-   "text": "Bennett’s MKs back an Eisenkot coalition",
-   "source": "TOI",
-   "region": "Middle East",
-   "field": "politics",
-   "status": "CONFIRMED"
-  },
-  {
    "place": "Riyadh",
    "text": "Houthi missile debris hits tower, 4 hurt",
    "source": "AFP",
@@ -426,8 +330,8 @@
    "status": "CONFIRMED"
   },
   {
-   "place": "Saudi Arabia",
-   "text": "Syria’s navy chief among 4 officers killed",
+   "place": "Saudi base",
+   "text": "Syria’s navy chief, 3 officers die in drill",
    "source": "Al Jazeera",
    "region": "Middle East",
    "field": "war",
@@ -466,27 +370,11 @@
    "status": "OFFICIAL"
   },
   {
-   "place": "Washington",
-   "text": "Trump signs energy-permitting law",
-   "source": "CNBC",
-   "region": "North America",
-   "field": "energy",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Carrefour",
-   "text": "Bukele says troops seized gang-held plant",
+   "place": "Haiti",
+   "text": "Salvadoran troops seize gang-held power plant",
    "source": "Reuters",
    "region": "Caribbean",
    "field": "security",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Brasília",
-   "text": "public-security amendment enacted",
-   "source": "Agência Brasil",
-   "region": "South America",
-   "field": "law",
    "status": "CONFIRMED"
   },
   {
@@ -496,14 +384,6 @@
    "region": "North America",
    "field": "climate",
    "status": "CONFIRMED"
-  },
-  {
-   "place": "New York",
-   "text": "Dow ends 7-day run; Nasdaq +0.34%",
-   "source": "24/7 Wall St",
-   "region": "North America",
-   "field": "markets",
-   "status": "CONFIRMED"
   }
  ],
  "date_check_html": "Not Thursday news, so left out: Ukraine’s 24-dead toll (2 Dec) · Mauritania boat (c. 28 Nov) · Pentagon “space weapon” report (1 Dec) · Buffett’s death (1 Dec) · UAE quits Sudan Quad (2 Dec)",
@@ -511,12 +391,14 @@
  "regions": 12,
  "fields": 18,
  "opts": {
-  "card_h": 148,
-  "pic_h": 68,
-  "hero_h": 208,
-  "map_h": 130,
-  "also_lh": 13.9,
-  "date_size": 46,
-  "lead_pic_w": 262
- }
+  "card_h": 167.0,
+  "pic_h": 82.0,
+  "hero_h": 193.0,
+  "map_h": 150.0,
+  "also_lh": 19.0,
+  "date_size": 44.0,
+  "lead_pic_w": 262.0
+ },
+ "also_note": "18 more stories from the same day",
+ "extra_css": ".it{font-size:13px}.it .t,.it .p{font-size:13.6px}.it .n{font-size:11px;width:17px}.it .s{display:none}.card h2{font-size:15px;line-height:1.1}.mapkey{display:none}.dc{font-size:11px}.dc b.l{font-size:10px}.card h2{font-size:15.6px}.card .d{font-size:11.2px}"
 }

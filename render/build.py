@@ -219,7 +219,8 @@ def page(data, opts):
     per_col = -(-len(items) // 3)
     cols = ''.join('<div>' + ''.join(items[c * per_col:(c + 1) * per_col]) + '</div>' for c in range(3))
     also = (f'<div class="lower block"><div class="also"><div class="hd">ALSO ON THURSDAY 3 DECEMBER'
-            f'<span>{len(briefs)} more dated stories, each with its outlet</span></div><div class="cols">{cols}</div></div></div>')
+            f'<span>{E(data.get("also_note", f"{len(briefs)} more dated stories, each with its outlet"))}</span></div>'
+            f'<div class="cols">{cols}</div></div></div>')
     dc = (f'<div class="dc block" data-fit="datecheck"><b class="l">DATE CHECK</b><div>{data["date_check_html"]}</div></div>')
     legend = ''.join(f'<span><i style="background:{STATUS_COLORS[s]}">{s}</i>{E(t)}</span>' for s, t in (
         ('OFFICIAL', "an authority's own word or data"), ('CONFIRMED', 'two or more outlets'),
