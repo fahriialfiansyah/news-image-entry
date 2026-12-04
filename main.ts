@@ -5,13 +5,15 @@
 // Local run, with MAKEFUN_OUTPUT_DIR standing in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const LIMITS = { bytes: 1_048_576, width: 1024, height: 1024 };
 
 const picture = readFileSync(new URL('./entry.png', import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// The grader provides /output; a local run may name a directory that does not exist yet.
+mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, 'entry.png'), picture);
 
 // The gate refuses a picture past its limits; report that here so a local run shows it before submitting.
