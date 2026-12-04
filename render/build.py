@@ -189,12 +189,14 @@ def page(data, opts):
     briefs = data['briefs']
     n_total = 1 + len(cards) + len(briefs)
     regions = data['regions']
+    # The field count is shown only when the stories file asks for it with show_fields.
+    fields_part = f" · {data['fields']} FIELDS" if data.get('show_fields') else ''
     located = [lead] + cards
     pins = [(i + 1, s['lon'], s['lat']) for i, s in enumerate(located) if s.get('lon') is not None]
     css_vars = (f':root{{--card-h:{card_h}px;--pic-h:{pic_h}px;--hero-h:{hero_h}px;--map-w:{map_w}px;'
                 f'--date-size:{o.get("date_size", 56)}px;--also-lh:{o.get("also_lh", 15.2)}px}}')
     top = (f'<div class="top block"><span>{E(data["kicker_left"])}</span>'
-           f'<span class="r">{n_total} STORIES · {regions} REGIONS · EVERY ONE FROM THURSDAY 3 DEC 2026 · TIMES UTC</span></div>')
+           f'<span class="r">{n_total} STORIES · {regions} REGIONS{fields_part} · EVERY ONE FROM THURSDAY 3 DEC 2026 · TIMES UTC</span></div>')
     mast = f'<div class="mast block"><div class="date">{E(data["date_line"])}</div><div class="deck">{E(data["deck"])}</div></div>'
     tl = ('<div class="tl block" data-fit="timeline"><div class="lbl">THURSDAY IN UTC</div>' + ''.join(
         f'<div class="ev"><b>{E(t)}</b>{E(x)}</div>' for t, x in data['timeline']) + '</div>') if data.get('timeline') else ''

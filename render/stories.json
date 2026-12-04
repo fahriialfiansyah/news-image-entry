@@ -99,19 +99,19 @@
    "field": "disaster"
   },
   {
-   "scene": "elnino_globe",
-   "kicker": "PACIFIC · CLIMATE · WMO",
-   "headline": "WMO: El Niño is the strongest since records began in 1950",
-   "detail_html": "Pacific forecast a record <em>3.6°C above normal</em> for Dec–Feb.",
-   "fact": "SINCE 1950",
-   "status": "OFFICIAL",
+   "scene": "chess_board",
+   "kicker": "SWITZERLAND · SPORT · CHESS",
+   "headline": "World chess title: Game 8 drawn, Sindarov leads 5–3",
+   "detail_html": "A 41-move draw in Geneva; <em>6 games left</em>, 7.5 points wins the title.",
+   "fact": "SINDAROV 5–3",
+   "status": "CONFIRMED",
    "when": "Thu 3 Dec",
-   "sources": "WMO · AFP",
-   "lon": -140,
-   "lat": 0,
-   "map_label": "Pacific",
-   "region": "Global",
-   "field": "climate"
+   "sources": "ChessBase India · Chess.com",
+   "lon": 6.18,
+   "lat": 46.22,
+   "map_label": "Geneva",
+   "region": "Western Europe",
+   "field": "sport"
   },
   {
    "scene": "tanker_mine",
@@ -252,20 +252,20 @@
    "status": "CONFIRMED"
   },
   {
-   "place": "Brussels",
-   "text": "EU finds Meta broke DSA rules on scam ads",
-   "source": "EU Commission",
-   "region": "Western Europe",
-   "field": "tech",
-   "status": "OFFICIAL"
-  },
-  {
    "place": "Odesa",
    "text": "Russia says it hit two cargo ships",
    "source": "Reuters",
    "region": "Eastern Europe",
    "field": "war",
    "status": "CLAIM"
+  },
+  {
+   "place": "Pacific",
+   "text": "WMO says El Niño is the strongest since 1950",
+   "source": "WMO",
+   "region": "Global",
+   "field": "climate",
+   "status": "OFFICIAL"
   },
   {
    "place": "Seoul",
@@ -282,6 +282,14 @@
    "region": "Southeast Asia",
    "field": "conflict",
    "status": "REPORTED"
+  },
+  {
+   "place": "Xiamen",
+   "text": "UNESCO lists N. Korea’s taekwondo as heritage",
+   "source": "Kyunghyang",
+   "region": "East Asia",
+   "field": "culture",
+   "status": "CONFIRMED"
   },
   {
    "place": "Kuala Lumpur",
@@ -313,14 +321,6 @@
    "source": "ABC",
    "region": "Oceania",
    "field": "disaster",
-   "status": "CONFIRMED"
-  },
-  {
-   "place": "Saudi base",
-   "text": "Syria’s navy chief, 3 officers die in drill",
-   "source": "Al Jazeera",
-   "region": "Middle East",
-   "field": "war",
    "status": "CONFIRMED"
   },
   {
@@ -375,7 +375,7 @@
  "date_check_html": "Not Thursday news, so left out: Ukraine’s 24-dead toll (2 Dec) · Mauritania boat (c. 28 Nov) · Pentagon “space weapon” report (1 Dec) · Buffett’s death (1 Dec) · UAE quits Sudan Quad (2 Dec)",
  "footer_right": "times UTC · drawings made in code, not photographs",
  "regions": 12,
- "fields": 18,
+ "fields": 16,
  "opts": {
   "card_h": 162.0,
   "pic_h": 77.0,
@@ -390,5 +390,6 @@
   "map_w": 330.0
  },
  "also_note": "17 more stories from the same day",
- "extra_css": ".it{font-size:13px}.it .t,.it .p{font-size:13.6px}.it .n{font-size:11px;width:17px}.it .s{display:none}.card h2{font-size:15px;line-height:1.1}.mapkey{display:none}.dc{font-size:11px}.dc b.l{font-size:10px}.card h2{font-size:15.6px}.card .d{font-size:11.2px}"
+ "extra_css": ".it{font-size:13px}.it .t,.it .p{font-size:13.6px}.it .n{font-size:11px;width:17px}.it .s{display:none}.card h2{font-size:15px;line-height:1.1}.mapkey{display:none}.dc{font-size:11px}.dc b.l{font-size:10px}.card h2{font-size:15.6px}.card .d{font-size:11.2px}",
+ "show_fields": true
 }

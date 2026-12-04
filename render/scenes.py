@@ -463,24 +463,25 @@ def quake_house(w, h, k='quake'):
 
 
 def chess_board(w, h, k='chess'):
-    """A chessboard in perspective with a king and a queen, and a scoreboard."""
+    """A chessboard with a white and a black king, and a scoreboard."""
     out = [f'<rect width="{w}" height="{h}" fill="#2b2f3a"/>']
-    bx, by, bs = w * .06, h * .14, h * .78
-    n = 6
+    bx, by, bs = w * .05, h * .08, h * .86
+    n = 4
     c = bs / n
     for i in range(n):
         for j in range(n):
             out.append(f'<rect x="{bx + i * c:.1f}" y="{by + j * c:.1f}" width="{c:.1f}" height="{c:.1f}" fill="{"#e9dcc0" if (i + j) % 2 == 0 else "#8a6a48"}"/>')
     # King (white) and king (black) silhouettes.
-    for px, col, edge in ((bx + c * 1.5, '#fbfaf5', '#555'), (bx + c * 4.5, '#1a1a1a', '#888')):
-        py = by + c * 3.6
+    for px, col, edge in ((bx + c * 1.0, '#fbfaf5', '#555'), (bx + c * 3.0, "#1a1a1a", '#888')):
+        py = by + c * 2.75
         out.append(f'<path d="M{px - c * .45:.1f},{py:.1f} L{px + c * .45:.1f},{py:.1f} L{px + c * .3:.1f},{py - c * .3:.1f} L{px + c * .22:.1f},{py - c * 1.3:.1f} '
                    f'L{px - c * .22:.1f},{py - c * 1.3:.1f} L{px - c * .3:.1f},{py - c * .3:.1f} Z" fill="{col}" stroke="{edge}" stroke-width=".7"/>'
                    f'<rect x="{px - c * .06:.1f}" y="{py - c * 1.75:.1f}" width="{c * .12:.1f}" height="{c * .4:.1f}" fill="{col}" stroke="{edge}" stroke-width=".5"/>'
                    f'<rect x="{px - c * .18:.1f}" y="{py - c * 1.62:.1f}" width="{c * .36:.1f}" height="{c * .12:.1f}" fill="{col}" stroke="{edge}" stroke-width=".5"/>')
     sx = bx + bs + w * .05
     out.append(f'<rect x="{sx:.1f}" y="{h * .2:.1f}" width="{w - sx - w * .05:.1f}" height="{h * .6:.1f}" rx="3" fill="#11141b" stroke="#555" stroke-width=".7"/>')
-    out.append(f'<text x="{(sx + w * .95) / 2:.1f}" y="{h * .58:.1f}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="{h * .26:.1f}" fill="#f3d27a">½–½</text>')
+    out.append(f'<text x="{(sx + w * .95) / 2:.1f}" y="{h * .38:.1f}" text-anchor="middle" font-family="Inter" font-weight="700" font-size="{h * .13:.1f}" fill="#cfd6e4">GAME 8</text>')
+    out.append(f'<text x="{(sx + w * .95) / 2:.1f}" y="{h * .68:.1f}" text-anchor="middle" font-family="Inter" font-weight="800" font-size="{h * .28:.1f}" fill="#f3d27a">½–½</text>')
     return ''.join(out)
 
 
